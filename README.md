@@ -39,4 +39,4 @@ The analysis uses the publicly available **OpenNeuro ds004504 (v1.0.9)** dataset
 1. Install the required dependencies by running `pip install -r requirements.txt`.
 2. Download the preprocessed `derivatives/` folder and `participants.tsv` from [OpenNeuro ds004504](https://openneuro.org/datasets/ds004504/versions/1.0.9).
 3. Update `DATA_DIR` in the notebook to point to your local dataset directory.
-4. Run `Resting-State EEG in Alzheimer's Disease, FTD, and Healthy Controls.ipynb` in Jupyter Notebook (recommended via the MNE-Python environment).
+4. Run `eeg_ad_ftd_analysis.ipynb` in Jupyter Notebook (recommended via the MNE-Python environment).
